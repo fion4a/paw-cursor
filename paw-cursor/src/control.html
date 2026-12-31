@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<title>Cat Cursor</title>
+<link rel="stylesheet" href="control.css">
+</head>
+<body>
+<main>
+  <section class="win">
+    <div class="titlebar">
+      <span id="title-name">CATS.EXE — Midnight</span>
+      <span class="btns"><span>_</span><span>□</span><span id="title-x" title="Keluar">×</span></span>
+    </div>
+    <div id="preview">
+      <div id="preview-fx"></div>
+      <div id="preview-cat"></div>
+      <div id="preview-err">ERROR: TOO MANY CATS</div>
+      <div id="preview-bubble">
+        <b id="preview-name">Midnight</b>
+        <span id="preview-status">Kucing lagi jalan-jalan ngikutin kursor kamu.</span>
+      </div>
+    </div>
+    <div class="meta">
+      <span class="chip c1" id="chip-status">ON<small>status</small></span>
+      <span class="chip c2"><span id="chip-size">112</span><small>ukuran</small></span>
+      <span class="chip c3" id="chip-effect">Bulan ✦<small>efek khas</small></span>
+    </div>
+    <section class="pad">
+      <h2>Pilih hewan</h2>
+      <div id="skins"></div>
+    </section>
+    <section class="pad">
+      <h2>Ukuran hewan <span id="size-label">112</span></h2>
+      <input id="size" type="range" min="72" max="160" step="4" value="112">
+    </section>
+    <section id="shortcuts" class="pad">
+      <p><b>Ctrl + Alt + Shift + C</b> — ON / OFF dari mana saja</p>
+      <p><b>Ctrl + Alt + Shift + Q</b> — keluar aplikasi</p>
+      <p>Klik kiri keluar love, klik kanan bintang, scroll nada musik. Klik cepat beruntun efeknya makin rame.</p>
+      <p id="shortcut-status"></p>
+      <p id="mouse-status"></p>
+    </section>
+    <div id="actions">
+      <button id="btn-toggle" class="on" type="button">
+        <span id="toggle-dot"></span>
+        <span id="toggle-label">▶ KURSOR: ON</span>
+      </button>
+      <button id="btn-quit" type="button">KELUAR</button>
+    </div>
+    <div id="sub-actions">
+      <button id="btn-hide" type="button">Sembunyikan panel</button>
+      <p id="note">Panel disembunyikan = hewan tetap jalan, buka lagi dari ikon tray dekat jam. Tombol X panel = keluar aplikasi.</p>
+    </div>
+  </section>
+</main>
+<script src="cat.js"></script>
+<script src="effects.js"></script>
+<script src="control.js"></script>
+</body>
+</html>
